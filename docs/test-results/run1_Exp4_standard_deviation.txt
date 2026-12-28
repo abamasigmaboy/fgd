@@ -1,0 +1,31 @@
+Сборка начата 28.12.2026 13:20:32.
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp4\bin\Debug\net9.0\Exp4.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Включена параллелизация тестов для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp4\bin\Debug\net9.0\Exp4.dll (рабочие роли: 18, область: MethodLevel)
+  Пройден TC02_NaturalNumbers_Precision4_ReturnsRoundedDeviation [3 ms]
+  Пройден TC15_NaNInArray_ThrowsArgumentException [< 1 ms]
+  Пройден TC01_NaturalNumbers_Precision2_ReturnsRoundedDeviation [3 ms]
+  Пройден TC08_AllEqualValues_ReturnsZero [3 ms]
+  Пройден TC10_AccuracyOverload_Accuracy001_ReturnsRoundedDeviation [< 1 ms]
+  Пройден TC05_FractionalValues_Precision2_ReturnsRoundedDeviation [3 ms]
+  Пройден TC14_PrecisionGreaterThan15_ThrowsArgumentOutOfRangeException [< 1 ms]
+  Пройден TC12_EmptyArray_ThrowsArgumentException [< 1 ms]
+  Пройден TC13_NegativePrecision_ThrowsArgumentOutOfRangeException [< 1 ms]
+  Пройден TC16_ZeroAccuracy_ThrowsArgumentOutOfRangeException [< 1 ms]
+  Пройден TC04_EvenDeviation_Precision2_ReturnsExactValue [3 ms]
+  Пройден TC06_FractionalValues_Precision3_ReturnsRoundedDeviation [3 ms]
+  Пройден TC03_NaturalNumbers_Precision0_RoundsToInteger [3 ms]
+  Пройден TC11_NullArray_ThrowsArgumentNullException [< 1 ms]
+  Пройден TC07_SingleElement_ReturnsZero [3 ms]
+  Пройден TC09_NegativeAndPositiveValues_Precision2_ReturnsRoundedDeviation [3 ms]
+
+Тестовый запуск выполнен.
+Всего тестов: 16
+     Пройдено: 16
+ Общее время: 0,3758 Секунды
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.80

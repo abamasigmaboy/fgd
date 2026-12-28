@@ -1,0 +1,24 @@
+Сборка начата 28.12.2026 13:20:30.
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp2\bin\Debug\net9.0\Exp2.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Включена параллелизация тестов для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp2\bin\Debug\net9.0\Exp2.dll (рабочие роли: 18, область: MethodLevel)
+  Пройден TC08_SortBySelection_ExtremeValues_SortsAscending [4 ms]
+  Пройден TC09_Constructor_NullArray_ThrowsArgumentNullException [3 ms]
+  Пройден TC04_SortByQuick_ReverseSorted_SortsAscending [4 ms]
+  Пройден TC05_SortBySelection_SingleElement_LeavesArrayUnchanged [4 ms]
+  Пройден TC02_SortByQuick_MixedValues_SortsAscending [4 ms]
+  Пройден TC07_SortByQuick_AllEqualValues_SortsWithoutLoop [4 ms]
+  Пройден TC06_SortByQuick_EmptyArray_LeavesArrayEmpty [4 ms]
+  Пройден TC01_SortBySelection_MixedValues_SortsAscending [4 ms]
+  Пройден TC03_SortBySelection_AlreadySorted_KeepsOrder [4 ms]
+
+Тестовый запуск выполнен.
+Всего тестов: 9
+     Пройдено: 9
+ Общее время: 0,4081 Секунды
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.82

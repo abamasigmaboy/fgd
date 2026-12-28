@@ -1,0 +1,24 @@
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\TestProjectLab1\bin\Debug\net9.0\TestProjectLab1.dll (.NETCoreApp,Version=v9.0)
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp3\bin\Debug\net9.0\Exp3.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp4\bin\Debug\net9.0\Exp4.dll (.NETCoreApp,Version=v9.0)
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp2\bin\Debug\net9.0\Exp2.dll (.NETCoreApp,Version=v9.0)
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\TDDProject\bin\Debug\net9.0\TDDProject.dll (.NETCoreApp,Version=v9.0)
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\exp5\bin\Debug\net9.0\exp5.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+
+Пройден!   : не пройдено     0, пройдено     5, пропущено     0, всего     5, длительность 29 ms. - TestProjectLab1.dll (net9.0)
+
+Пройден!   : не пройдено     0, пройдено    28, пропущено     0, всего    28, длительность 51 ms. - TDDProject.dll (net9.0)
+
+Пройден!   : не пройдено     0, пройдено    11, пропущено     0, всего    11, длительность 32 ms. - exp5.dll (net9.0)
+
+Пройден!   : не пройдено     0, пройдено    16, пропущено     0, всего    16, длительность 44 ms. - Exp4.dll (net9.0)
+
+Пройден!   : не пройдено     0, пройдено     9, пропущено     0, всего     9, длительность 31 ms. - Exp3.dll (net9.0)
+
+Пройден!   : не пройдено     0, пройдено     9, пропущено     0, всего     9, длительность 31 ms. - Exp2.dll (net9.0)

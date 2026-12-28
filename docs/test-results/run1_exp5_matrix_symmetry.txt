@@ -1,0 +1,26 @@
+Сборка начата 28.12.2026 13:20:34.
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\exp5\bin\Debug\net9.0\exp5.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Включена параллелизация тестов для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\exp5\bin\Debug\net9.0\exp5.dll (рабочие роли: 18, область: MethodLevel)
+  Пройден TC10_NonSquareMatrix_ThrowsArgumentException [< 1 ms]
+  Пройден TC02_4x4SecondarySymmetric_ReturnsTrue [3 ms]
+  Пройден TC05_ZeroMatrix_ReturnsTrue [3 ms]
+  Пройден TC01_3x3SecondarySymmetricNotMain_ReturnsTrue [3 ms]
+  Пройден TC08_3x3MainDiagonalSymmetricOnly_ReturnsFalse [3 ms]
+  Пройден TC06_EmptyMatrix_ReturnsTrue [3 ms]
+  Пройден TC07_2x2Asymmetric_ReturnsFalse [3 ms]
+  Пройден TC03_2x2SecondarySymmetric_ReturnsTrue [3 ms]
+  Пройден TC11_NullMatrix_ThrowsArgumentNullException [< 1 ms]
+  Пройден TC04_1x1Matrix_ReturnsTrue [3 ms]
+  Пройден TC09_3x3OneMismatchedPair_ReturnsFalse [3 ms]
+
+Тестовый запуск выполнен.
+Всего тестов: 11
+     Пройдено: 11
+ Общее время: 0,3744 Секунды
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.79

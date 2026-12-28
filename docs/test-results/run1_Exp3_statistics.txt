@@ -1,0 +1,24 @@
+Сборка начата 28.12.2026 13:20:31.
+Тестовый запуск для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp3\bin\Debug\net9.0\Exp3.dll (.NETCoreApp,Version=v9.0)
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Включена параллелизация тестов для C:\Users\lavrov1\Desktop\DF\TestProjectLab1-master\Exp3\bin\Debug\net9.0\Exp3.dll (рабочие роли: 18, область: MethodLevel)
+  Пройден TC06_SingleNegativeOdd_IsOdd [3 ms]
+  Пройден TC04_EmptyArray_ReturnsZeros [3 ms]
+  Пройден TC07_LargeValues_SumDoesNotOverflow [3 ms]
+  Пройден TC01_MixedPositiveAndNegativeValues_ReturnsSumAndParityCounts [3 ms]
+  Пройден TC05_SingleZero_IsEven [3 ms]
+  Пройден TC08_AllNegativeValues_ReturnsSumAndParityCounts [3 ms]
+  Пройден TC09_Constructor_NullArray_ThrowsArgumentNullException [3 ms]
+  Пройден TC03_AllOddValues_ReturnsSumAndZeroEvenCount [3 ms]
+  Пройден TC02_AllEvenValues_ReturnsSumAndZeroOddCount [3 ms]
+
+Тестовый запуск выполнен.
+Всего тестов: 9
+     Пройдено: 9
+ Общее время: 0,4034 Секунды
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.83
